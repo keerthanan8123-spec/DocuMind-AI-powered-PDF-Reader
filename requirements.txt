@@ -1,0 +1,7 @@
+streamlit
+pymupdf
+scikit-learn
+google-genai
+python-dotenv
+pandas
+gTTS
