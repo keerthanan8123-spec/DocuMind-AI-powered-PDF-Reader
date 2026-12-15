@@ -54,26 +54,33 @@ Never upload your `.env` file to GitHub.
 Installation and Setup
 
 1. Clone the Repository
+   
 git clone https://github.com/keerthanan8123-spec/DocuMind-AI-powered-PDF-Reader.git
 cd DocuMind-AI
 
 2. Create a Virtual Environment
+   
 python -m venv venv
 
 3. Activate the Environment
+   
 Windows:
 venv\Scripts\activate
 
 4. Install Dependencies
+   
 pip install -r requirements.txt
 
 5. Configure Gemini API Key
+    
 Create a ".env" file in the main project folder:
 
 GEMINI_API_KEY=your_gemini_api_key
+
 Replace the placeholder with your own API key. Never upload this file to GitHub.
 
 6. Run the Application
+   
 streamlit run app.py
 
 How It Works
